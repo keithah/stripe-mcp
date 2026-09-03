@@ -23,13 +23,13 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.25.2",
-    "@smithery/sdk": "^1.6.4",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@smithery/sdk": "^4.3.0",
     "stripe": "^19.1.0",
     "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@smithery/cli": "^1.4.1",
+    "@smithery/cli": "^4.11.1",
     "@types/node": "^24.9.1",
     "typescript": "^5.9.3"
   }
